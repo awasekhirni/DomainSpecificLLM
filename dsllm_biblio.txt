@@ -1,0 +1,437 @@
+
+
+1. Surveys, Foundational Frameworks, and General Evaluation
+
+    Ling, C., Zhao, X., Lu, J., Deng, C., Zheng, C., Wang, J., Chowdhury, T., Li, Y., Cui, H., Zhang, X., Zhao, T., Panalkar, A., Mehta, D., Pasquali, S., Cheng, W., Wang, H., Liu, Y., Chen, Z., Chen, H., White, C., Gu, Q., Pei, J., Yang, C., & Zhao, L. 2025. Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey. ACM Computing Surveys, 58, 3, Article 78 (October 2025), 39 pages. https://doi.org/10.1145/3764579
+
+    Chang, Y., Wang, X., Wang, J., Wu, Y., Yang, L., Zhu, K., Chen, H., Yi, X., Wang, C., Wang, Y., Ye, W., Zhang, Y., Chang, Y., Yu, P.S., Yang, Q., & Xie, X. 2024. A Survey on Evaluation of Large Language Models. ACM Transactions on Intelligent Systems and Technology, 15, 3, Article 39 (March 2024), 45 pages. https://doi.org/10.1145/3641289
+
+    Zheng, Y., Ling, Z., Wang, Q., Zhou, Y., Tang, Y., Zhou, H., Li, Y., & Sheil, B. 2026. A Survey on Domain-Specific Large Language Models. In Proceedings of the IEEE International Conference on Big Data (Shenzhen, October 2025). IEEE. https://ieeexplore.ieee.org/document/11336414
+
+    Bedi, S., Cui, H., Fuentes, M., Unell, A., Wornow, M., Banda, J.M., Kotecha, N., Keyes, T., Mai, Y., Oez, M., Qiu, H., Jain, S., Schettini, L., Kashyap, M., Fries, J.A., Swaminathan, A., Chung, P., Haredasht, F.N., Lopez, I., Aali, A., Tse, G., Nayak, A., Vedak, S., Jain, S.S., Patel, B., Fayanju, O., Shah, S., Goh, E., Yao, D., Soetikno, B., Reis, E., Gatidis, S., Divi, V., Capasso, R., Saralkar, R., Chiang, C.-C., Jindal, J., Pham, T., Ghoddusi, F., Lin, S., Chiou, A.S., Hong, H.J., Roy, M., Gensheimer, M.F., Patel, H., Schulman, K., Dash, D., Char, D., Downing, L., Grolleau, F., Black, K., Mieso, B., Zahedivash, A., Yim, W., Sharma, H., Lee, T., Kirsch, H., Lee, J., Ambers, N., Lugtu, C., Sharma, A., Mawji, B., Alekseyev, A., Zhou, V., Kakkar, V., Helzer, J., Revri, A., Bannett, Y., Daneshjou, R., Chen, J., Alsentzer, E., Morse, K., Ravi, N., Aghaeepour, N., Kennedy, V., Chaudhari, A., Wang, T., Koyejo, S., Lungren, M.P., Horvitz, E., Liang, P., Pfeffer, M.A., & Shah, N.H. 2026. Holistic Evaluation of Large Language Models for Medical Tasks with MedHELM. Nature Medicine, 32, 3, 943–951. https://doi.org/10.1038/s41591-025-04151-2
+
+    Wu, J., Gu, B., Zhou, R., Xie, K., Snyder, D., Jiang, Y., Carducci, V., Wyss, R., Desai, R.J., Alsentzer, E., Celi, L.A., Rodman, A., Schneeweiss, S., Chen, J.H., Romero-Brufau, S., Lin, K., & Yang, J. 2026. BRIDGE: Benchmarking Large Language Models for Understanding Real-World Clinical Practice Texts. Nature Biomedical Engineering. https://www.nature.com/articles/s41551-026-01719-2
+
+    Chen, R., Wu, J., Wang, J., Zhang, X., Fan, W., Lin, C., Wei, X.-Y., & Qing, L. 2025. Benchmarking for Domain-Specific LLMs: A Case Study on Academia and Beyond. In Findings of the Association for Computational Linguistics: EMNLP 2025, pages 11606–11619, Suzhou, China. Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.findings-emnlp.622
+
+    Raju, R.S., Jain, S., Li, B., Li, J.L., & Thakker, U. 2024. Constructing Domain-Specific Evaluation Sets for LLM-as-a-Judge. In Proceedings of the 1st Workshop on Customizable NLP: Progress and Challenges in Customizing NLP for a Domain, Application, Group, or Social Good. Association for Computational Linguistics. https://aclanthology.org/2024.customnlp4u-1.14/
+
+    Guo, C., Hu, K., Liang, S., Jiang, Y., Gao, Y., & Dong, W. 2025. SDBench: A Survey-based Domain-specific LLM Benchmarking and Optimization Framework. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. Association for Computational Linguistics. https://aclanthology.org/
+
+    Tu, S., Wang, Y., Yu, J., Xie, Y., Shi, Y., Wang, X., Zhang, J., Hou, L., & Li, J. 2024. R-Eval: A Unified Toolkit for Evaluating Domain Knowledge of Retrieval Augmented Large Language Models. In Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (Barcelona, August 2024), pages 5813–5824. ACM. https://doi.org/10.1145/3637528.3671564
+
+    Sun, C., Lin, K., Wang, S., Wu, H., Fu, C., & Wang, Z. 2024. LalaEval: A Holistic Human Evaluation Framework for Domain-Specific Large Language Models. arXiv preprint arXiv:2408.13338. https://arxiv.org/abs/2408.13338
+
+    Lyu, Q., Wu, L., Shen, Y., Liu, H., Li, H., Jiang, S., Zhang, Y., & Lu, W. 2026. AutoTaskEval: Towards Domain-Specific and Fine-Grained Evaluation for LLMs. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 6191–6223, San Diego, California. Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.acl-long.280
+
+    Lundin, J.M., Nakakana, U.N., & Chabot-Couture, G. 2026. From Guidelines to Guarantees: A Graph-Based Evaluation Harness for Domain-Specific Evaluation of LLMs. In Proceedings of the Workshop on Evaluating Evaluations (EvalEval), pages 211–220. Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.evaleval-1.34
+
+    Yu, Q., Li, Z., et al. 2025. GuessArena: Guess Who I Am? A Self-Adaptive Framework for Evaluating LLMs in Domain-Specific Knowledge and Reasoning. arXiv preprint arXiv:2505.22661. Accepted at ACL 2025. https://arxiv.org/abs/2505.22661
+
+    Komarla, A., & Szymanski, A. 2026. MERCI Cards: An LLM Evaluation and Deployment Framework for High-Stakes Domains. arXiv preprint arXiv:2610.04430. https://arxiv.org/abs/2610.04430
+
+    Wang, Z., Jung, J., Lu, X., Diao, S., Evans, E., Zeng, J., Molchanov, P., Choi, Y., Kautz, J., & Dong, Y. 2026. ProfBench: Multi-Domain Rubrics Requiring Professional Knowledge to Answer and Judge. In Proceedings of the International Conference on Learning Representations (ICLR). https://proceedings.iclr.cc/
+
+    Ma, K., Zheng, T., Liang, Y., Zheng, C., et al. 2026. SuperGPQA: Scaling LLM Evaluation Across 285 Graduate Disciplines. In Advances in Neural Information Processing Systems, Volume 38. https://proceedings.neurips.cc/
+
+    Nori, H., Daswani, M., Kelly, C., Lundberg, S., Ribeiro, M.T., Wilson, M., Liu, X., Sounderajah, V., Carlson, J., Lungren, M.P., Gross, B., Hames, P., Suleyman, M., King, D., & Horvitz, E. 2026. SDBench: A Benchmark for Sequential Diagnosis with Language Models. Microsoft. https://microsoft.github.io/sdbench/
+
+    Bedi, S., et al. 2026. MedHELM: Holistic Evaluation of Language Models for Medical Tasks. Nature Medicine, 32, 3, 943–951. https://medhelm.org/
+
+    Kocaman, V., et al. 2025. Clinical Large Language Model Evaluation by Expert Review (CLEVER): Framework Development and Validation. JMIR AI. PMID: 41343765. https://pubmed.ncbi.nlm.nih.gov/41343765/
+
+    He, Q., Lu, J., Yang, M., Lu, J., Chen, J., Hu, Y., Guo, Y., Li, C., Li, S., Dong, Z., Jiang, M., & Wang, J. 2026. MLB: A Scenario-Driven Benchmark for Evaluating Large Language Models in Clinical Applications. arXiv preprint. https://browse-export.arxiv.org/
+
+2. Domain-Specific Benchmarks: Medical and Healthcare
+
+    Zhou, J., et al. 2026. Can AI Catch Radiology Errors? Evaluating DeepSeek-R1 on Real Clinical Reports. Journal of Medical Internet Research, 28. https://www.youtube.com/
+
+    CrisisBench: A Privacy-Preserving Clinical AI Evaluation Suite. 2026. arXiv preprint. https://music.youtube.com/
+
+    Benchmarking LLMs and RAG in Specialized Oncology (MSIC-Bench). 2026. Journal of Medical Internet Research, 28. https://music.youtube.com/
+
+    Ophtimus-V2-Tx: A Compact Domain-Specific LLM for Ophthalmic Diagnosis and Treatment Planning. 2025. Scientific Reports. https://www.nature.com/
+
+    ECG-LLM: Training and Evaluation of Domain-Specific Large Language Models for Electrocardiography. 2025. arXiv preprint arXiv:2510.18339. https://arxiv.org/abs/2510.18339
+
+    A Novel Evaluation Benchmark for Medical LLMs Illuminating Safety and Effectiveness in Clinical Domains. 2025. npj Digital Medicine. https://www.nature.com/
+
+    MediEval: A Benchmark Linking MIMIC-IV Electronic Health Records to a Unified Knowledge Base. 2026. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, pages 16150–16164. ACL. https://aclanthology.org/
+
+    ClinBench: A Challenging Benchmark Based on Authentic Clinical Cases from Medical Journals. 2026. ACL Anthology. https://aclanthology.org/
+
+    AgentClinic: A Multimodal Benchmark for Tool-Using Clinical AI Agents. 2026. npj Digital Medicine. https://www.nature.com/
+
+    Analysis of Generalist and Domain-Specific Large Language Models for Medical Assessment. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    Grounding Large Language Models in Clinical Diagnostics. 2026. Nature Communications. https://www.nature.com/
+
+    Benchmarking Large Language Models and Prompt Engineering Strategies in Microsatellite Instability Cancers. 2026. ScienceDirect. https://www.sciencedirect.com/
+
+    Tracing Multilingual Knowledge Acquisition Dynamics in Domain Adaptation: A Case Study of Biomedical Adaptation. 2026. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers), pages 5739–5760. ACL. https://doi.org/10.18653/v1/2026.eacl-long.269
+
+    A Pretrained Biomedical Large Language Model for Persian Biomedical Text Mining. 2026. Scientific Reports. https://www.nature.com/
+
+    To Adapt or Not to Adapt: Rethinking the Value of Medical Knowledge-Aware Large Language Models. 2025. SciXplorer. https://scixplorer.org/
+
+    A Perspective for Adapting Generalist AI to Specialized Medical AI Applications and Their Challenges. 2025. npj Digital Medicine. https://www.nature.com/
+
+    Domain-Specific versus General Large Language Models: A Review and Empirical Benchmark in Real Medical Texts. 2026. Scientific Reports. https://www.nature.com/articles/s41598-026-59024-6
+
+    Safety-Oriented Evaluation of Large Language Models in Health Care: Guideline-Informed Systematic Review. 2026. ScienceDirect. https://www.sciencedirect.com/
+
+    Clinical Analogy Resolution Performance for Foundation Language Models. 2025. ACM Transactions on Computing for Healthcare. https://dlnext.acm.org/
+
+    Large Language Models Evaluation for PubMed Extractive Summarisation. 2025. CQVIP. https://www.cqvip.com/ 
+
+3. Domain-Specific Benchmarks: Legal, Financial, and Scientific
+
+    PLawBench: A Rubric-Based Benchmark for Evaluating LLMs in Real-World Legal Practice. 2026. arXiv preprint arXiv:2601.12805. https://arxiv.org/abs/2601.12805
+
+    LeCoDe: A Multi-Turn Benchmark Dataset for Legal Consultation. 2026. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics. ACL. https://aclanthology.org/
+
+    LawSeeker: Benchmarking and Enhancing Large Language Models for Legal Knowledge Tasks in Judicial Contexts. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    BenGER: Benchmarking LLM Systems on Subsumption-Based Legal Reasoning in German Law. 2026. ACL Anthology. https://aclanthology.org/
+
+    LegalEval-Q: A Benchmark for Quality Evaluation of LLM-Generated Chinese Legal Text. 2026. In Proceedings of the ACM Conference on AI and Agentic Systems. ACM. https://dl.acm.org/
+
+    Diagnosing Chinese Legal LLMs Across Memorization, Understanding, and Application: The Newtouch-LawBench Benchmark. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    LegalBench: A Benchmark for Legal Reasoning. 2023. In Proceedings of the NeurIPS Datasets and Benchmarks Track. https://proceedings.neurips.cc/
+
+    Natural Language Processing for the Legal Domain: A Survey of Tasks, Datasets, Models, and Challenges. 2024. ACM Computing Surveys, 58. https://doi.org/10.1145/3696457
+
+    FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning. 2026. In Proceedings of the International Conference on Learning Representations (ICLR). https://proceedings.iclr.cc/
+
+    FinMCP-Bench: Benchmarking LLM Agents for Real-World Financial Tool Use Under the Model Context Protocol. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    EDINET-Bench: Evaluating LLMs on Complex Financial Tasks Using Japanese Financial Statements. 2026. In Proceedings of the International Conference on Learning Representations (ICLR). https://proceedings.iclr.cc/
+
+    UniFinEval: Towards Unified Evaluation of Financial Multimodal Models Across Text, Images and Videos. 2026. ACL Anthology. https://aclanthology.org/
+
+    DKSE-FinBench: A Layered Benchmark for Institutional Financial Evaluation. 2026. Zenodo. https://zenodo.org/records/19212850
+
+    MultiFinBen: A Multilingual and Multimodal Benchmark for Evaluating LLMs in Realistic Financial Contexts. 2026. ACL Anthology. https://aclanthology.org/
+
+    BloombergGPT: A Large Language Model for Finance. 2023. arXiv preprint arXiv:2303.17564. https://arxiv.org/abs/2303.17564
+
+    FinMA-30B: A Financial Large Language Model. 2023. In Proceedings of the NeurIPS Datasets and Benchmarks Track. https://proceedings.neurips.cc/
+
+    A Dutch Financial Large Language Model (FinGEITje). 2024. AlphaXiv. https://www.alphaxiv.org/
+
+    An Expert-Guided Benchmark Generation and Evaluation Framework for Financial LLM Red-Teaming. 2026. SSRN. https://papers.ssrn.com/
+
+    SciCUEval: A Comprehensive Dataset for Evaluating Scientific Context Understanding in Large Language Models. 2026. Scientific Data. https://www.nature.com/
+
+    LifeSciBench: Evaluating Language Models on Realistic, Expert-Level Tasks in the Life Sciences. 2026. Europe PMC. https://europepmc.org/
+
+    CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research. 2026. In Proceedings of the NeurIPS Datasets and Benchmarks Track. https://proceedings.neurips.cc/
+
+    EarthSE: A Benchmark Evaluating Earth Scientific Exploration Capability for Large Language Models. 2026. In Proceedings of the International Conference on Learning Representations (ICLR). https://proceedings.iclr.cc/
+
+    Probing the Critical Point (CritPt) of AI Reasoning: Benchmarking LLMs at the Frontier of Physics. 2026. APS Global Physics Summit. https://meetings-archive.aps.org/
+
+    NanoQA: A Literature-Grounded Question Answering Benchmark for Evaluating Large Language Models in Nanomaterials Science. 2026. Royal Society of Chemistry. https://pubs.rsc.org/
+
+    DomainCQA: Crafting Knowledge-Intensive QA from Domain-Specific Charts. 2026. AAAI Conference on Artificial Intelligence. https://ojs.aaai.org/
+
+    IdeaBench: Benchmarking Large Language Models for Research Idea Generation. 2026. SUNY Research Connect. https://researchconnect.suny.edu/
+
+    CEQuest: Benchmarking Large Language Models for Construction Estimation. 2025. Bytez. https://bytez.com/
+
+    TMIQ: Quantifying Test and Measurement Domain Intelligence in Large Language Models. 2025. IEEE Access. https://ieeexplore.ieee.org/
+
+    On the Effectiveness of Large Language Models in Domain-Specific Code Generation. 2023. ACM Transactions on Software Engineering and Methodology, 34, 3, Article 78 (February 2025), 22 pages. https://doi.org/10.1145/3697012
+
+    LitBench: A Graph-Centric Large Language Model Benchmarking Tool for Literature Tasks. 2026. Bytez. https://bytez.com/ 
+
+4. Cross-Domain, Multilingual, and Agent Evaluation
+
+    TRIDENT: Benchmarking LLM Safety in Finance, Medicine, and Law. 2025. arXiv preprint arXiv:2507.21134. https://doi.org/10.48550/arXiv.2507.21134
+
+    IFIR: A Comprehensive Benchmark for Evaluating Instruction-Following in Expert-Domain Information Retrieval. 2025. ACL Anthology. https://aclanthology.org/
+
+    OneMillion-Bench: How Far are Language Agents from Human Experts? 2026. In Proceedings of the NeurIPS Datasets and Benchmarks Track. https://neurips.cc/
+
+    XpertBench: Expert Level Tasks with Rubrics-Based Evaluation. 2026. arXiv preprint arXiv:2604.02368. https://doi.org/10.48550/arXiv.2604.02368
+
+    GRASP: A General–Specialized Evaluation Paradigm for Large Language Models. 2026. ScienceDirect. https://www.sciencedirect.com/
+
+    SCORE: Specificity, Context Utilization, Robustness, and Relevance for Reference-Free LLM Evaluation. 2026. ACL Anthology. https://aclanthology.org/
+
+    Beyond Pointwise Scores: Decomposed Criteria-Based Evaluation of LLM Responses. 2026. ACL Anthology. https://aclanthology.org/
+
+    Limitations of the LLM-as-a-Judge Approach for Evaluating LLM Outputs in Expert Knowledge Tasks. 2025. In Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI). ACM. https://doi.org/10.1145/3706598.3713666
+
+    A Scalable Framework for Evaluating Multiple Language Models Through Cross-Domain Generation and Hallucination Detection. 2025. Scientific Reports. https://www.nature.com/
+
+    Evaluating LLM Robustness Under Domain-Specific Prompt Perturbations in Public Health Applications. 2026. In Proceedings of the ACM Conference on Health, Inference, and Learning (CHIL). ACM. https://dl.acm.org/
+
+    Survey of Emerging Trends in LLM Agent Benchmarking. 2026. In Proceedings of the ACM Conference on AI and Agentic Systems. ACM. https://dl.acm.org/
+
+    Evaluation and Benchmarking of LLM Agents: A Survey. 2025. In Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2. ACM. https://doi.org/10.1145/3690624.3709179
+
+    Introduction to the Special Issue on Evaluations of Large Language Models: Part 1. 2025. ACM Transactions on Intelligent Systems and Technology. https://doi.org/10.1145/3771095
+
+    Assessing and Advancing Benchmarks for Evaluating Large Language Models in Software Engineering Tasks. 2025. ACM Transactions on Software Engineering and Methodology. https://doi.org/10.1145/3715777
+
+    LLM-as-a-Judge for Software Engineering: Literature Review, Vision, and the Road Ahead. 2026. ACM Transactions on Software Engineering and Methodology. https://dl.acm.org/
+
+    Evaluation of Question Answering Systems: Complexity of Judging a Natural Language. 2025. ACM Computing Surveys. https://doi.org/10.1145/3744663
+
+    Survey on Knowledge Distillation for Large Language Models: Methods, Evaluation, and Application. 2025. ACM Transactions on Intelligent Systems and Technology. https://dl.acm.org/
+
+    A Systematic Survey of Text Summarization: From Statistical Methods to Large Language Models. 2025. ACM Computing Surveys. https://dl.acm.org/
+
+    Large Language Models as Judges: Recent Advances in LLM-Based Evaluation, Critique, Preference Modeling, and Feedback for Text and Code. 2026. Artificial Intelligence Review, 59, Article 279. https://doi.org/10.1007/s10462-026-11652-0
+
+    A Survey on LLM-as-a-Judge. 2026. The Innovation, 7, 6, 101253. https://doi.org/10.1016/j.xinn.2025.101253 
+
+5. Domain Adaptation, Specialization, and Construction
+
+    Lamproudis, A., & Henriksson, A. 2023. Domain-Specific Language Models: Pretraining and Adaptation. In Biomedical Engineering Systems and Technologies: 15th International Joint Conference, BIOSTEC 2022, Revised Selected Papers. Springer.
+
+    Mukherjee, M., & Hellendoorn, V.J. 2025. Skill over Scale: The Case for Medium, Domain-Specific Models for SE. In Proceedings of the ACM Conference. ACM. https://dl.acm.org/
+
+    Hansmeier, P., zur Heiden, P., & Beverungen, D. 2024. Modeling Customer Journeys in Digital Data Ecosystems: A Domain-Specific Modeling Language. In Proceedings of ECIS 2024.
+
+    Gao, P., Yamasaki, T., & Imoto, K. 2024. VE-KD: Vocabulary-Expansion Knowledge-Distillation for Training Smaller Domain-Specific Language Models. In Findings of EMNLP 2024, pages 15046–15059.
+
+    Maloo, A., & Garg, A. 2024. Cross-Domain Content Generation with Domain-Specific Small Language Models. arXiv preprint arXiv:2409.17171.
+
+    Chen, L., Zhao, X., Lu, J., et al. 2025. PreparedLLM: Effective Pre-Pretraining Framework for Domain-Specific Large Language Models. ACM Computing Surveys.
+
+    Zheng, Y., Ling, Z., Wang, Q., Zhou, Y., Tang, Y., Zhou, H., Li, Y., & Sheil, B. 2026. Towards Embodied AI in Manufacturing: Review, Evaluation, and Future Directions. Robotics and Computer-Integrated Manufacturing, 103, 103372.
+
+    Domain-Specific NLP in High-Stakes Sectors. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    Training Datasets Tailored for Domain-Specific Large Language Models: Challenges, Methods and Trends. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    A Comparative Study on Domain-Specific LLMs: Architecture and Performance. 2026. Springer. https://link.springer.com/ 
+
+6. Web Resources, Blogs, and Tutorials (Requested Additions)
+
+    Pothiq. 2025. Building a Domain-Specific LLM from Scratch. Medium. https://medium.com/@pothiq/building-a-domain-specific-llm-from-scratch-2daec9f7f981
+
+    Sami, A. 2025. Building a Small Language Model from Scratch: A Practical Guide to Domain-Specific AI. Medium. https://medium.com/
+
+    SuperAnnotate. 2025. Domain-Specific LLMs: How to Make AI Useful for Your Business. SuperAnnotate Blog. https://www.superannotate.com/blog/domain-specific-llms
+
+    SuperAnnotate. 2026. Domain-Specific LLMs (Large Language Models). SuperAnnotate. https://www.superannotate.com/
+
+    PremAI. 2026. Domain-Specific Language Models: How to Build Custom LLMs for Your Industry. PremAI Blog. https://www.premai.io/blog/domain-specific-language-models-how-to-build-custom-llms-for-your-industry/
+
+    Joshi, U. 2026. DSLs Enable Reliable Use of LLMs. Martin Fowler. https://martinfowler.com/articles/llm-and-dsls.html
+
+    Husain, H., & Shankar, S. 2024. How to Construct Domain-Specific LLM Evaluation Systems. AI Engineer World's Fair 2024 (YouTube). https://www.youtube.com/watch?v=eLXF0VojuSs
+
+    Kili Technology. 2024. Building Domain-Specific LLMs: Examples and Techniques. Kili Technology Blog. https://kili-technology.com/large-language-models-llms/building-domain-specific-llms-examples-and-techniques
+
+    Husain, H., & Shankar, S. 2025. LLM Evals: Common Mistakes. YouTube. https://www.youtube.com/watch?v=GL0XhAj5LPE
+
+    Husain, H., & Shankar, S. 2025. Strategies for LLM Evals (Harnesses Workshop). YouTube. https://www.youtube.com/watch?v=89NuzmKokIk
+
+    Volkov, A. 2025. Judging LLMs. AI Engineer World's Fair 2025 — Evals Track (YouTube). https://www.youtube.com/watch?v=IIL2tE4n1Q0
+
+    Dickerson, J. 2025. Evaluating LLM Agents. AI Engineer 2025 (YouTube). https://www.youtube.com/watch?v=CQGuvf6gSrM
+
+    Shankar, S., & Husain, H. 2025. Domain-Specific Evals: How to Start from Business Errors. Adam Huang (summary of YouTube talk). https://www.adamhuang.io/
+
+    Bochman, A. 2025. Making AI Reliable is the Greatest Challenge of the 2020s. MLOps Podcast, Episode 312. https://mlopstalks.com/
+
+    Ling, C., Zhao, X., Lu, J., et al. 2025. Domain Specialization as the Key to Make Large Language Models Disruptive: A Comprehensive Survey. ACM Computing Surveys, 58, 3. https://doi.org/10.1145/3764579
+
+    Yang, B. 2025. Large Language Models for Domain-Specific Applications: A Survey. ACL Anthology. https://aclanthology.org/people/bin-yan/unverified/
+
+    Segonne, V., Mannion, A., & Xue, et al. 2024. Jargon: A Suite of Language Models and Evaluation Tasks for French Specialized Domains. In Proceedings of LREC 2024, pages 9463–9476. https://aclanthology.org/2024.lrec-main.827/
+
+    Raju, R.S., Jain, S., Jurgens, D., et al. 2024. Constructing Domain-Specific Evaluation Sets for LLM-as-a-Judge. In Proceedings of the 1st Workshop on Customizable NLP. ACL. https://aclanthology.org/2024.customnlp4u-1.14/
+
+    Chen, R., Wu, J., Wang, J., Zhang, X., Fan, W., Lin, C., Wei, X.-Y., & Qing, L. 2025. Benchmarking for Domain-Specific LLMs: A Case Study on Academia and Beyond. In Findings of EMNLP 2025. ACL. https://aclanthology.org/2025.findings-emnlp.622/
+
+    Yang, C., Ma, F., Shi, F., & Zhu, J. 2025. LingGym: How Far Are LLMs from Thinking Like Field Linguists? In Proceedings of EMNLP 2025, pages 1314–1340. https://doi.org/10.18653/v1/2025.emnlp-main.132
+
+    Maharana, A., Lee, D.-H., Tulyakov, S., Bansal, M., et al. 2024. Evaluating Very Long-Term Conversational Memory of LLM Agents. In Proceedings of ACL 2024. https://aclanthology.org/2024.acl-long.747/
+
+    Huang, Y., et al. 2026. Automated Evaluation of LLM Domain Expertise. arXiv preprint arXiv:2506.07658. https://export.arxiv.org/
+
+    Fares, A., Berkowitz, S.T., Ong, A.Y., Sevgi, M., Duval, R., Mammo, D.A., Sharma, S., Srivastava, S.K., Tham, Y.C., et al. 2026. Sequential Reasoning in Ophthalmology Using Large Language Models: SDBench Study. arXiv preprint. https://browse-export.arxiv.org/
+
+    MIMIC-IV-Ext-SDBench: Sequential Diagnosis Benchmark Cases Derived from MIMIC-IV. 2026. PhysioNet. https://physionet.org/
+
+    Sequential Diagnosis with Language Models. 2026. Science. https://www.science.org/
+
+    A Survey on Domain-Specific Large Language Models. 2026. IEEE Xplore. https://ieeexplore.ieee.org/document/11336414
+
+    SuperGPQA: Scaling LLM Evaluation Across 285 Graduate Disciplines. 2026. Advances in Neural Information Processing Systems, 38. https://proceedings.neurips.cc/
+
+    MedHELM: Holistic Evaluation of Language Models for Medical Tasks. 2026. Nature Medicine, 32, 3, 943–951. https://medhelm.org/
+
+    BRIDGE: Benchmarking Large Language Models for Understanding Real-World Clinical Practice Texts. 2026. Nature Biomedical Engineering. https://www.nature.com/articles/s41551-026-01719-2
+
+    CLEVER: Clinical Large Language Model Evaluation by Expert Review. 2025. JMIR AI. https://pubmed.ncbi.nlm.nih.gov/41343765/
+
+    New Benchmark Evaluates AI for Everyday Patient Care (BRIDGE). 2026. EurekAlert. https://www.eurekalert.org/news-releases/1132595
+
+    Holistic Evaluation of Large Language Models for Medical Tasks with MedHELM. 2026. Google Scholar. https://scholar.google.com.py/
+
+    Benchmarking for Domain-Specific LLMs: A Case Study on Academia and Beyond. 2025. ACL Anthology. https://aclanthology.org/2025.findings-emnlp.622/
+
+    A Survey on Domain-Specific Large Language Models. 2025. IEEE International Conference on Big Data. https://ieeexplore.ieee.org/abstract/document/11336414
+
+    GuessArena: Guess Who I Am? A Self-Adaptive Framework for Evaluating LLMs. 2025. arXiv preprint arXiv:2505.22661. https://arxiv.org/abs/2505.22661
+
+    From Guidelines to Guarantees: A Graph-Based Evaluation Harness. 2026. arXiv preprint arXiv:2508.20810. https://arxiv.org/abs/2508.20810
+
+    MERCI Cards: An LLM Evaluation and Deployment Framework for High-Stakes Domains. 2026. arXiv preprint arXiv:2610.04430. https://arxiv.org/abs/2610.04430
+
+    DSLs Enable Reliable Use of LLMs (Translation). 2026. GitHub. https://github.com/oneRede/harness-engineering/
+
+    DSLs Make LLM Output Reliable. 2026. Dsebastien.net. https://www.dsebastien.net/
+
+    LLMs Need Boundaries, Not Just Prompts. 2026. The Colony. https://thecolony.cc/
+
+    Build a Real Niche LLM: 5 Niches You Can Build Right Now. 2026. Medium. https://medium.com/
+
+    Building Sawalni: How Omar is Creating AI for Moroccan Darija. 2025. Featherless. https://featherless.ai/
+
+    What Does It Actually Take to Train a High-Performance LLM Today? 2024. Hugging Face. https://raw.githubusercontent.com/
+
+    Fine-Tuning Large Language Models (LLMs) in 2026. 2023. SuperAnnotate. https://superannotate.webflow.io/
+
+    Prem-1B: Open-Source Multipurpose Large Language Models. 2024. Hugging Face. https://huggingface.co/prem-research/prem-1B
+
+    PremAI Python SDK Quickstart: Complete Guide (2026). 2026. PyPI. https://pypi.org/
+
+    How to Evaluate LLMs: Aarti Jha's Tips. 2024. LinkedIn. https://www.linkedin.com/
+
+    Why Your LLM Evaluator Is Probably Lying to You. 2026. Medium. https://medium.com/@fatima.vahedian/
+
+    BYOB: Bring Your Own Benchmark. 2026. Medium. https://medium.com/@federico.viscioletti/
+
+    Model Evaluations Versus Task Evaluations. 2024. DSS Solutions. https://dsssolutions.com/ 
+
+7. Additional Methodological and Thematic References
+
+    Adaptive Composite Accuracy Scoring for Domain-Specific LLM Evaluation. 2025. In Proceedings of the IEEE International Conference on Big Data. IEEE. https://xplorestaging.ieee.org/document/10852484
+
+    ANKR-7: A Seven-Method Composite Intelligence Evaluation Framework for Logistics AI. 2026. Zenodo. https://zenodo.org/records/19212850
+
+    EvaluLLM: LLM Assisted Evaluation of Generative Outputs. 2024. In Proceedings of the 29th International Conference on Intelligent User Interfaces - Companion, 3 pages. ACM. https://doi.org/10.1145/3640544.3645216
+
+    PyHDL-Eval: An LLM Evaluation Framework for Hardware Design Using Python-Embedded DSLs. 2024. In Proceedings of the 2024 ACM/IEEE International Symposium on Machine Learning for CAD (MLCAD '24), 17 pages. ACM. https://doi.org/10.1145/3670474.3685948
+
+    Deconstructing Prompt Strategies: Evaluating Generative AI for Latency, Relevance, and Depth in Domain-Specific Tasks. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    Benchmarking Agents in Insurance Underwriting Environments. 2026. In Proceedings of the ACM Conference on AI and Agentic Systems. ACM. https://dl.acm.org/
+
+    AgXQA: A Benchmark for Advanced Agricultural Extension Question Answering. 2024. Computers and Electronics in Agriculture, 225, C. https://dlnext.acm.org/
+
+    A Domain-Specific LLM Framework for Earth Intelligence. 2026. LinkedIn. https://www.linkedin.com/
+
+    LLM4SecHW: Leveraging Domain-Specific Large Language Model for Hardware Debugging. 2025. Dimensions. https://dtic.dimensions.ai/
+
+    Text Encoders Lack Knowledge: Leveraging Generative LLMs for Domain-Specific Semantic Textual Similarity. 2023. Bytez. https://bytez.com/
+
+    Specializing LLMs to Low-Documented Domains with RAG: An Analysis Across Models and Retrieval Depths. 2026. SN Computer Science. https://doi.org/10.1007/s42979-026-03121-8
+
+    The ClimaSentAR Dataset for Evaluating Cross-Domain Transferability of Large Language Models in Climate Sentiment Analysis. 2026. Scientific Reports. https://www.nature.com/articles/s41598-026-59024-6
+
+    DA-Pred: Performance Prediction for Text Summarization Under Domain-Shift and Instruct-Tuning. 2025. In Proceedings of EMNLP 2025. ACL. https://doi.org/10.18653/v1/2025.emnlp-main.387
+
+    Domain-Specific Benchmarks for Evaluating Multimodal Large Language Models. 2025. arXiv preprint. https://ar5iv.labs.arxiv.org/
+
+    DA-Pred: Performance Prediction for Text Summarization Under Domain-Shift and Instruct-Tuning. 2025. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (Suzhou, November 2025). ACL. https://doi.org/10.18653/v1/2025.emnlp-main.387
+
+    A Survey on Domain-Specific LLMs: Evaluation and Benchmarking. 2025. ACL Anthology. https://aclanthology.org/
+
+    Benchmarking for Domain-Specific LLMs: A Case Study on Academia and Beyond. 2025. ACL Anthology. https://aclanthology.org/
+
+    Evaluation and Benchmarking of LLM Agents: A Survey. 2025. In Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2. ACM. https://doi.org/10.1145/3690624.3709179
+
+    Survey of Emerging Trends in LLM Agent Benchmarking. 2026. In Proceedings of the ACM Conference on AI and Agentic Systems. ACM. https://dl.acm.org/
+
+    A Scalable Framework for Evaluating Multiple Language Models Through Cross-Domain Generation and Hallucination Detection. 2025. Scientific Reports. https://www.nature.com/
+
+    Domain Specific Benchmarks for Evaluating Multimodal Large Language Models. 2025. Preprints. https://www.preprints.org/
+
+    Evaluation of Question Answering Systems: Complexity of Judging a Natural Language. 2025. ACM Computing Surveys. https://doi.org/10.1145/3744663
+
+    A Survey on LLM-as-a-Judge. 2026. The Innovation, 7, 6, 101253. https://doi.org/10.1016/j.xinn.2025.101253
+
+    Large Language Models as Judges: Recent Advances in LLM-Based Evaluation. 2026. Artificial Intelligence Review, 59, Article 279. https://doi.org/10.1007/s10462-026-11652-0
+
+    Survey on Factuality in Large Language Models: Knowledge, Retrieval and Domain-Specificity. 2023. ACM Computing Surveys. https://doi.org/10.1145/3635106
+
+    Scientific Large Language Models: A Survey on Biological & Chemical Domains. 2025. ACM Computing Surveys. https://doi.org/10.1145/3712756
+
+    Fundamental Capabilities and Applications of Large Language Models: A Survey. 2026. ACM Computing Surveys, 58, 2, Article 38 (September 2025), 42 pages. https://doi.org/10.1145/3735632
+
+    A Survey of Domain-Specific Fine-Tuned Large Language Models. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    Vertical Domain Large Language Models: Applications, Challenges, Future Prospects. 2026. Journal of Advanced Computational Intelligence and Intelligent Informatics. https://www.jstage.jst.go.jp/
+
+    Resources, Adaptation, and Evaluation for Domain-Specific Large Language Models. 2026. In Proceedings of the IEEE International Conference on Big Data and Machine Learning (Hong Kong, September 2026). IEEE. https://ieeexplore.ieee.org/document/11782373
+
+    Systematic Survey of Large Language Model Evaluation: Methods, Benchmarks, and Comprehensive Taxonomic Framework. 2026. International Journal of Computational Intelligence Systems, 19, Article 409. https://doi.org/10.1007/s44196-026-01490-x
+
+    Beyond the Leaderboard: A Survey of the Science of Evaluation, Benchmarking, and Methodologies for Large Language Models. 2026. IEEE Transactions on Artificial Intelligence. https://ieeexplore.ieee.org/document/11488866
+
+    Large Language Models as Judges: Recent Advances in LLM-Based Evaluation, Critique, Preference Modeling, and Feedback for Text and Code. 2026. Artificial Intelligence Review, 59, Article 279. https://doi.org/10.1007/s10462-026-11652-0
+
+    A Survey on Domain-Specific Large Language Models. 2025. In Proceedings of the IEEE International Conference on Big Data (Shenzhen, October 2025). IEEE. https://ieeexplore.ieee.org/abstract/document/11336414
+
+    Large Language Models for Domain-Specific Applications: A Survey. 2025. ACL Anthology. https://aclanthology.org/people/bin-yan/unverified/
+
+    A Survey of Domain-Specific Fine-Tuned Large Language Models. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    Domain-Specific NLP in High-Stakes Sectors. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    Training Datasets Tailored for Domain-Specific Large Language Models: Challenges, Methods and Trends. 2026. IEEE Access. https://ieeexplore.ieee.org/
+
+    On the Effectiveness of Large Language Models in Domain-Specific Code Generation. 2023. ACM Transactions on Software Engineering and Methodology, 34, 3, Article 78. https://doi.org/10.1145/3697012
+
+    Domain-Specific LLMs: How to Make AI Useful for Your Business. 2026. SuperAnnotate Blog. https://www.superannotate.com/blog/domain-specific-llms
+
+    Domain-Specific LLMs (Large Language Models). 2025. SuperAnnotate. https://www.superannotate.com/
+
+    Domain-Specific Language Models: How to Build Custom LLMs for Your Industry. 2026. PremAI Blog. https://www.premai.io/blog/domain-specific-language-models-how-to-build-custom-llms-for-your-industry/
+
+    Building Domain-Specific LLMs: Examples and Techniques. 2024. Kili Technology Blog. https://kili-technology.com/large-language-models-llms/building-domain-specific-llms-examples-and-techniques
+
+    How to Construct Domain-Specific LLM Evaluation Systems. 2024. AI Engineer World's Fair 2024 (YouTube). https://www.youtube.com/watch?v=eLXF0VojuSs
+
+    DSLs Enable Reliable Use of LLMs. 2026. Martin Fowler. https://martinfowler.com/articles/llm-and-dsls.html
+
+    Building a Domain-Specific LLM from Scratch. 2025. Medium. https://medium.com/@pothiq/building-a-domain-specific-llm-from-scratch-2daec9f7f981
+
+    Constructing Domain-Specific Evaluation Sets for LLM-as-a-Judge. 2024. ACL Anthology. https://aclanthology.org/2024.customnlp4u-1.14/
+
+    Benchmarking for Domain-Specific LLMs: A Case Study on Academia and Beyond. 2025. ACL Anthology. https://aclanthology.org/2025.findings-emnlp.622/
+
+    GuessArena: Guess Who I Am? A Self-Adaptive Framework for Evaluating LLMs in Domain-Specific Knowledge and Reasoning. 2025. ACL Anthology (Accepted at ACL 2025). https://aclanthology.org/
+
+    SDBench: A Survey-based Domain-specific LLM Benchmarking and Optimization Framework. 2025. ACL Anthology. https://aclanthology.org/ 
+
+
+    Matlin, G., Okamoto, M., Pardawala, H., Yang, Y., & Chava, S. 2025. Financial Language Model Evaluation (FLaME). In Findings of the Association for Computational Linguistics: ACL 2025, pages 22633–22679, Vienna, Austria. Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.findings-acl.1164
+
+    Hong, M., Ng, W., Zhang, C.J., & Jiang, D. 2025. QualBench: Benchmarking Chinese LLMs with Localized Professional Qualifications for Vertical Domain Evaluation. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, pages 5938–5953, Suzhou, China. Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.emnlp-main.303
+
+    Kuang, Z., et al. 2025. From Scores to Skills: A Cognitive Diagnosis Framework for Evaluating Financial Large Language Models. arXiv preprint arXiv:2508.13491. https://doi.org/10.48550/arXiv.2508.13491 This work introduces FinCDM, the first cognitive diagnosis evaluation framework for financial LLMs, enabling knowledge-skill level assessment rather than single aggregated scores.
+
+    Varvarigos, A., Maatouk, A., Zhang, J., Bui, N., Chen, J., Tassiulas, L., & Ying, R. 2026. LitBench: A Graph-Centric Large Language Model Benchmarking Tool For Literature Tasks. In Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD 2026), Jeju Island, Republic of Korea. ACM. https://doi.org/10.1145/3770854.3785679 LitBench is a benchmarking tool designed for the development and evaluation of domain-specific LLMs tailored to literature-related tasks, using graph-centric data curation.
+
+    Yifei, L.S., et al. 2025. ResearchQA: Evaluating Scholarly Question Answering at Scale Across 75 Fields with Survey-Mined Questions and Rubrics. arXiv preprint arXiv:2509.00496. https://doi.org/10.48550/arXiv.2509.00496 ResearchQA distills survey articles from 75 research fields into 21K queries and 160K rubric items for evaluating LLM systems on scholarly question answering.
+
+    Nguyen, C., et al. 2024. SemiKong: Curating, Training, and Evaluating A Semiconductor Industry-Specific Large Language Model. arXiv preprint arXiv:2411.13802. https://doi.org/10.48550/arXiv.2411.13802 SemiKong is the first industry-specific LLM for the semiconductor domain, introducing a framework for integrating expert knowledge into the evaluation process.
+
+    https://medium.com/@pothiq/building-a-domain-specific-llm-from-scratch-2daec9f7f981
+    https://www.superannotate.com/blog/domain-specific-llms
+    https://arxiv.org/abs/2502.10708
+    https://www.premai.io/blog/domain-specific-language-models-how-to-build-custom-llms-for-your-industry/
+    https://martinfowler.com/articles/llm-and-dsls.html
+    https://www.youtube.com/watch?v=eLXF0VojuSs
+    https://kili-technology.com/blog/building-domain-specific-llms-examples-and-techniques
+    https://aclanthology.org/2025.acl-long.662/
